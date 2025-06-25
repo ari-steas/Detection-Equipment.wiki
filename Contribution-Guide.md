@@ -5,4 +5,4 @@ Once you've made a pull request, the project's maintainers will review it and ei
 
 Make sure to test on _both_ local and dedicated server, and leave detailed notes!
 
-Should you have any questions about how the mod works, reach out to [@aristeas.](https://discordapp.com/users/474302106401243171) on discord and she'll try and help you out.
+Should you have any questions about how the mod works, reach out to [@aristeas.](https://discordapp.com/users/474302106401243171) on discord and she'll try to help you out.
