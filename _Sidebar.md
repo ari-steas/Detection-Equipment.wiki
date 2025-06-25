@@ -1,6 +1,7 @@
 # **Players and Server Owners**
 * **[[Using Detection Equipment]]**
 * **[[Client Mod List]]**
+* **[DetectionPbApi](https://github.com/ari-steas/Detection-Equipment/blob/master/Data/Scripts/DetectionEquipment/Server/PBApi/DetectionPbApi.cs)**
 
 ## **Modders**
 * **[[Modding with Detection Equipment]]**
